@@ -1,3 +1,4 @@
 #!/usr/bin/env bash
-set -e
-python -m streamlit run streamlit_app.py
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+streamlit run streamlit_app.py

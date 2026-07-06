@@ -1,0 +1,18 @@
+ERRORE: "Errore durante l'installazione dei requisiti"
+
+Causa probabile vista dallo screenshot:
+Streamlit Cloud sta leggendo il file packages.txt come elenco di pacchetti Linux da installare.
+Dentro il file erano presenti parole descrittive italiane, non pacchetti apt validi.
+
+Correzione:
+1. Eliminare packages.txt dal repository, se non servono librerie di sistema.
+2. Tenere solo requirements.txt con librerie Python:
+   - streamlit
+   - pandas
+   - plotly
+   - openpyxl
+3. Impostare Main file path su streamlit_app.py.
+4. Fare Commit & Push su GitHub.
+5. Su Streamlit Cloud premere Reboot app o Redeploy.
+
+Questa cartella e gia corretta.

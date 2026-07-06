@@ -1,29 +1,56 @@
-# FinancePlus APP 13_07 - Cartella Streamlit
+# FinancePlus APP 13_07 - Streamlit Cloud OK
 
-Cartella pronta per GitHub e Streamlit Cloud. Include una versione web dimostrativa e operativa della sintesi APP 13_07 con dashboard, confronto file, voti, Centrale Rischi, calcolo rate, archivio documentale demo e guida PDF.
+Cartella corretta per **GitHub + Streamlit Cloud**.
 
-## File principale
+## Errore corretto
+
+Lo screenshot mostra un errore durante l'installazione dei requisiti perche Streamlit Cloud tenta di installare pacchetti Linux inesistenti da `packages.txt`, ad esempio parole descrittive come `Nessun`, `pacchetto`, `sistema`, `obbligatorio`.
+
+In questa versione:
+
+- non e presente `packages.txt`;
+- non ci sono dipendenze di sistema apt;
+- `requirements.txt` contiene solo librerie Python valide;
+- il file principale e solo Streamlit, senza Tkinter.
+
+## File principale per Streamlit Cloud
 
 ```text
 streamlit_app.py
 ```
 
-Su Streamlit Cloud indicare questo file come **Main file path**.
-
-## Contenuto cartella
+## Contenuto
 
 ```text
-FinancePlus_APP_13_07_Streamlit/
+FinancePlus_APP_13_07_Streamlit_OK/
 ├── streamlit_app.py
 ├── requirements.txt
+├── runtime.txt
 ├── README.md
-├── .streamlit/config.toml
+├── .gitignore
+├── .streamlit/
+│   └── config.toml
 ├── assets/
 ├── data/
+├── docs/
 ├── reports/
-├── start_streamlit.sh
-└── start_streamlit.bat
+├── start_streamlit.bat
+└── start_streamlit.sh
 ```
+
+## Deploy su GitHub + Streamlit Cloud
+
+1. Crea un nuovo repository GitHub.
+2. Carica tutti i file e le cartelle di questa cartella.
+3. Su Streamlit Cloud premi **New app**.
+4. Seleziona repository e branch.
+5. In **Main file path** scrivi:
+
+```text
+streamlit_app.py
+```
+
+6. Avvia il deploy.
 
 ## Avvio locale
 
@@ -32,23 +59,6 @@ pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
 
-Oppure:
+## Nota importante
 
-- Windows: doppio click su `start_streamlit.bat`
-- Mac/Linux: `./start_streamlit.sh`
-
-## Funzionalità incluse
-
-- Dashboard FinancePlus APP 13_07
-- Tabella comparativa file/moduli
-- Voti per funzionalità, completezza e grafica
-- Grafico classifica funzionalità
-- Centrale Rischi demo con score operativo
-- Calcolo rate e simulazione finanziamento
-- Area Documenti/IDP con rinomina suggerita
-- Architettura consigliata GitHub/Streamlit
-- Download e anteprima PDF illustrativo APP 13_07
-
-## Note operative
-
-Questa versione non usa Tkinter ed è quindi compatibile con Streamlit Cloud. Per un uso in produzione si consiglia di collegare database persistente e storage documentale esterno, ad esempio Google Drive, pCloud, S3 o database PostgreSQL.
+Non rinominare `requirements.txt` e non inserire un file `packages.txt` con frasi descrittive. `packages.txt`, quando presente, deve contenere solo nomi reali di pacchetti Debian/apt, uno per riga.
