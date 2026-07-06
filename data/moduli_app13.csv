@@ -1,0 +1,11 @@
+Modulo,File/Area,Descrizione,Funzionalita,Completezza,Grafica,Priorita
+Dashboard Cliente 360,streamlit_app.py,Cruscotto operativo con KPI clienti documenti CR report e scoring,9.5,9.0,9.5,Alta
+Versione Web Streamlit,streamlit_app.py,Versione cloud pronta per GitHub e Streamlit Cloud senza Tkinter,9.5,9.0,9.5,Alta
+Versione Desktop Tkinter,app_cliente360_cloudfinance_cr_ultimate.py,Versione locale desktop con archivio e funzioni gestionali,9.0,8.5,8.5,Media
+Centrale Rischi,data/centrale_rischi_demo.csv,Analisi affidamenti utilizzi sconfini scaduti garanzie e rischio,9.5,9.0,8.5,Alta
+Reportistica PDF,reports/,Manuali dossier report banca sintesi illustrativa e download,9.0,9.0,9.0,Alta
+Calcolo Rate,data/rate_demo.csv,Calcolo rata mensile residui inizio fine e riepilogo operazioni,8.5,8.0,8.0,Media
+Archivio Documentale,Modulo Documenti,Caricamento classificazione cliente mese tipologia e download file,9.0,8.5,8.5,Alta
+IDP OCR AI,Modulo Documenti,Base logica per lettura intelligente e classificazione documenti,8.5,7.5,8.5,Alta
+GitHub/Streamlit,.streamlit/config.toml,Struttura deploy cloud requirements README e configurazione tema,9.0,9.0,9.0,Alta
+Manuale APP 13_07,Sintesi_Illustrativa_APP_13_07_FinancePlus.pdf,Guida illustrativa con tabelle voti roadmap e confronto funzioni,9.0,9.5,9.0,Alta
